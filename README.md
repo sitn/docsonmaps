@@ -33,13 +33,4 @@ docker compose build
 docker compose push
 ```
 
-Set the DOCKER_HOST environment variable and launch the build/run :
-
-```powershell
-$env:DOCKER_HOST="<PATH_TO_REMOTE_HOST>"
-docker compose pull
-docker compose up -d
-```
-
-With `docker compose up`, pass `VITE_API_URL` through an `environment:` or `env_file:` entry in
-`docker-compose.yaml`
+Then update tag version in the Helm Chart and sync.
